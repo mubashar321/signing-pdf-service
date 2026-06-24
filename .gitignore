@@ -1,0 +1,21 @@
+# Secrets / credentials
+.env
+certs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Runtime storage (database, uploaded/generated submissions & templates)
+storage/db.sqlite3
+storage/submissions/
+storage/templates/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
